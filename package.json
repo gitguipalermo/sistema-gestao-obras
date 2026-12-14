@@ -1,5 +1,5 @@
 {
-  "name": "gestao-obras-fullstack-auth",
+  "name": "gestao-obra-fullstack-auth",
   "version": "2.1.0",
   "description": "Sistema de Gestão de Obras com Controle de Acesso (Administrador vs Supervisor) e Alertas de Inconsistência",
   "main": "server.js",
