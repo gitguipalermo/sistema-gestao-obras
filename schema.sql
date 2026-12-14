@@ -7,7 +7,7 @@
 --                    atualização por inconsistência cadastral + gestão de usuários.
 -- ============================================================================
 
-CREATE DATABASE IF NOT EXISTS gestao_obra
+CREATE DATABASE IF NOT EXISTS u559698905_g_obra
   DEFAULT CHARACTER SET utf8mb4
   DEFAULT COLLATE utf8mb4_unicode_ci;
 
