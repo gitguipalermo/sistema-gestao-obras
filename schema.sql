@@ -11,7 +11,7 @@ CREATE DATABASE IF NOT EXISTS u559698905_g_obra
   DEFAULT CHARACTER SET utf8mb4
   DEFAULT COLLATE utf8mb4_unicode_ci;
 
-USE gestao_obras;
+USE u559698905_g_obra_gui;
 
 -- 0. Tabela de Usuários e Permissões
 CREATE TABLE IF NOT EXISTS usuarios (
